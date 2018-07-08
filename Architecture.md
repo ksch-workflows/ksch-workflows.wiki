@@ -1,0 +1,3 @@
+- [Use Case overview](https://goo.gl/SHXPYv)
+- [Hospital departments in general](https://drive.google.com/file/d/1PaMekxBfya_Zt9JGYqKHMNm9Uz-t-qND/view?usp=sharing)
+- https://speakerdeck.com/axelfontaine/majestic-modular-monoliths
