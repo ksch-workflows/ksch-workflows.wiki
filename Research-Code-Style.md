@@ -1,0 +1,5 @@
+- https://google.github.io/styleguide/javaguide.html
+- https://cwiki.apache.org/confluence/display/GEODE/Code+Style+Guide
+- [The Elements of Java Style](https://books.google.de/books?id=Z2CKvVZjPPEC)
+- [Effective Java](https://books.google.de/books?id=ka2VUBqHiWkC)
+- [Clean Code](https://books.google.de/books?id=_i6bDeoCQzsC)
