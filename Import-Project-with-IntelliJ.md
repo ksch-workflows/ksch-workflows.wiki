@@ -1,0 +1,2 @@
+- Install Lombok plugin
+- Enable annotation processing
