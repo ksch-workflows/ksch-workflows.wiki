@@ -1,9 +1,11 @@
-https://en.wikipedia.org/wiki/Spring_Framework
+Spring is a framework to develop enterprise applications with Java. It provides features like dependency injection, simplified database access, and system integration via REST APIs or messaging. The Spring Boot project simplifies working with Spring by providing features like automatic configuration and dependency management for commonly used libraries.
+
+Further information: https://en.wikipedia.org/wiki/Spring_Framework
 
 # Documentation
 - [Spring Tutorial](http://www.tutorialspoint.com/spring/index.htm)
 - [Spring Guides](https://spring.io/guides)
-- [https://docs.spring.io/spring/docs/current/spring-framework-reference/](https://docs.spring.io/spring/docs/current/spring-framework-reference/)
+- [Spring Framework Documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference)
 
 # Advantages
 - Spring makes 90% of the development tasks very easy.
