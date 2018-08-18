@@ -1,0 +1,2 @@
+- http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+- https://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html
