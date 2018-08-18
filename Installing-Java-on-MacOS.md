@@ -1,0 +1,3 @@
+- https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html
+- https://stackoverflow.com/questions/24342886/how-to-install-java-8-on-mac
+- https://gist.github.com/JeOam/a926dbb5145c4d0789c1
