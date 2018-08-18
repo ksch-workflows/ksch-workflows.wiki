@@ -1,2 +1,3 @@
 - Install Lombok plugin
 - Enable annotation processing
+- Import Gradle project
