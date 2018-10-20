@@ -1,2 +1,2 @@
-# Developer Guide
+**Developer Guide**
 - [Introducting a new module](#)
