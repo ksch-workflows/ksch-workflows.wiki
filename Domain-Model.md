@@ -4,6 +4,7 @@
 - Administration
 - Registration
 - Doctor's office
+- Pharmacy
 
 ## Clinical services
 ### Patient management
