@@ -1,4 +1,2 @@
-- [Use Case overview](https://goo.gl/SHXPYv)
-- [Hospital departments in general](https://drive.google.com/file/d/1PaMekxBfya_Zt9JGYqKHMNm9Uz-t-qND/view?usp=sharing)
-- [Draft software structure](https://drive.google.com/file/d/1KPSp7kKHSg8TbYZh7l6dyjDfIKx5c1M2/view?usp=sharing)
+- https://dev.to/janux_de/building-a-greenfield-hospital-information-system-with-java-spring-boot-apache-wicket-and-gradle-4np1
 - https://speakerdeck.com/axelfontaine/majestic-modular-monoliths
