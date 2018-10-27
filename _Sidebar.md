@@ -3,4 +3,5 @@
 - [Requirements](requirements)
 
 **Developer Guide**
-- [Introducting a new module](#)
+- [Architecture](architecture)
+- [Introducting a new module](new-module)
