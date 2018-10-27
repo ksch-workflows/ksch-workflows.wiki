@@ -14,18 +14,18 @@
 - Patient profile
 
 ### Pharmacy
-Drug storehouse management
-Register drug disposal
+- Drug storehouse management
+- Register drug disposal
 
 ### Medical records
-medical history
-examinations
-treatments
+- medical history
+- examinations
+- treatments
 
 ### Ward management
-Ward admission
-Ward discharge
-Bed management
+- Ward admission
+- Ward discharge
+- Bed management
 
 ### Order entry
 - Computerized physician order entry (CPOE)
