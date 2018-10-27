@@ -1,9 +1,9 @@
 # Modularization concept
 
 ## User interface
-### Administration
-### Registration
-### Doctor's office
+- Administration
+- Registration
+- Doctor's office
 
 ## Clinical services
 ### Patient management
