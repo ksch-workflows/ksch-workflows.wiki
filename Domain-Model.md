@@ -1,3 +1,7 @@
+# Processes
+
+- Also see: https://bahmni.atlassian.net/wiki/spaces/BAH/pages/115805323/High+Level+User+Workflows+in+Bahmni
+
 # Modularization concept
 
 ## User interface
