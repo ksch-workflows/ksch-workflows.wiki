@@ -1,0 +1,1 @@
+- [Modularization concept](https://docs.google.com/document/d/1XJzBQrNEDF7uacyayKQXlVyzkbMv2xOKzGquANciqOA/edit?usp=sharing)
