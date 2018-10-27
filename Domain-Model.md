@@ -1,1 +1,16 @@
-- [Modularization concept](https://docs.google.com/document/d/1XJzBQrNEDF7uacyayKQXlVyzkbMv2xOKzGquANciqOA/edit?usp=sharing)
+
+
+# Modularization concept
+
+## Clinical services
+- Patient management
+- Pharmacy
+- Medical records
+- Ward management
+- Order entry
+- Laboratory
+
+## Administrative services
+- Billing
+- Staff
+- Reports
