@@ -1,4 +1,4 @@
-**Project management**
+**Project Management**
 - [Domain model](domain-model)
 - [Requirements](requirements)
 
