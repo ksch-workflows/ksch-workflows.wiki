@@ -1,0 +1,7 @@
+- Print invoice
+- Print receipts
+- Register payment
+- Charges and billing
+  - Procedures
+  - Supplies
+  - Evaluations
