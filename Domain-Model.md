@@ -66,3 +66,15 @@
 - Patient census
 - Outpatients per month
 
+# Legal
+- regulations
+- accreditation
+- compliance
+
+# Miscellaneous
+## Patient journey
+- [Process mapping the patient journey: an introduction](https://www.bmj.com/content/341/bmj.c4078)
+
+
+
+
