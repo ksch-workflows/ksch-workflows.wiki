@@ -12,59 +12,18 @@
 - Pharmacy
 
 ## Clinical services
-### Patient management
-- Master Patient Index (MPI)
-- Admission
-- Discharge
-- (Transfer)
-- Patient profile
-
-### Pharmacy
-- Drug storehouse management
-- Register drug disposal
-
-### Medical records
-- medical history
-- examinations
-- treatments
-
-### Ward management
-- Ward admission
-- Ward discharge
-- Bed management
-
-### Order entry
-- Computerized physician order entry (CPOE)
-- Request things required for patient care
-  - Procedures
-  - Imaging
-  - Tests
-
-### Laboratory
-- receive lab orders
-- result validation
-- result viewing
+- [Patient management](https://github.com/ksch-workflows/ksch-workflows/wiki/patient-management-module)
+- [Pharmacy](https://github.com/ksch-workflows/ksch-workflows/wiki/pharmacy-module)
+- [Medical records](https://github.com/ksch-workflows/ksch-workflows/wiki/medical-records-module)
+- [Ward management](https://github.com/ksch-workflows/ksch-workflows/wiki/ward-management-module)
+- [Order entry](https://github.com/ksch-workflows/ksch-workflows/wiki/order-entry-module)
+https://github.com/ksch-workflows/ksch-workflows/wiki/laboratory-module)
 
 ## Administrative services
-### Billing
-- Print invoice
-- Print receipts
-- Register payment
-- Charges and billing
-  - Procedures
-  - Supplies
-  - Evaluations
+- [Billing](https://github.com/ksch-workflows/ksch-workflows/wiki/billing-module)
+- [Staff](https://github.com/ksch-workflows/ksch-workflows/wiki/staff-module)
+- [Reports](https://github.com/ksch-workflows/ksch-workflows/wiki/reports-module)
 
-### Staff
-- Roles and permissions
-- User accounts
-
-
-### Reports
-- Audit
-- Treatment type statistics
-- Patient census
-- Outpatients per month
 
 # Legal
 - regulations
