@@ -5,7 +5,7 @@
 
 # Modularization concept
 
-## User interface
+## ~~User interface~~ Workflows
 - Administration
 - Registration
 - Doctor's office
