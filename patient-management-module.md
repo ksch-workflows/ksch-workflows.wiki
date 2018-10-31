@@ -3,3 +3,7 @@
 - Discharge
 - (Transfer)
 - Patient profile
+
+# Patient census
+- [Definition census](https://medical-dictionary.thefreedictionary.com/census)
+- 
