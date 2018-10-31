@@ -24,11 +24,6 @@
 - [Staff](https://github.com/ksch-workflows/ksch-workflows/wiki/staff-module)
 - [Reports](https://github.com/ksch-workflows/ksch-workflows/wiki/reports-module)
 
-# Glossary
-
-- USG: https://en.wikipedia.org/wiki/USG
-
-
 # Miscellaneous
 ## Patient journey
 - [Process mapping the patient journey: an introduction](https://www.bmj.com/content/341/bmj.c4078)
