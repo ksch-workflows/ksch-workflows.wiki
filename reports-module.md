@@ -1,0 +1,4 @@
+- Audit
+- Treatment type statistics
+- Patient census
+- Outpatients per month
