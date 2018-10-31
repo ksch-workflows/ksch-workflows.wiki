@@ -1,0 +1,3 @@
+- Ward admission
+- Ward discharge
+- Bed management
