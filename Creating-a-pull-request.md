@@ -1,0 +1,33 @@
+This page describes how to create a pull request using a command-line interface. With a graphical Git client the steps are the same, just using the respective buttons there.
+
+# Prerequisites
+- [Git](https://git-scm.com/) is installed on your computer.
+- Project is [forked](https://help.github.com/articles/fork-a-repo/) on GitHub.
+- Project is [cloned](https://help.github.com/articles/cloning-a-repository/) locally.
+
+# Create a new branch
+```
+git checkout master
+git checkout -b my-branch-name
+```
+
+# Do your changes
+...
+
+# Create a commit
+```
+git status
+git add .
+git commit -m "Add my changes"
+```
+
+# Push the changes to GitHub
+```
+git push origin my-branch-name
+```
+
+# Create a pull request
+
+See [help.github.com](https://help.github.com/articles/creating-a-pull-request/) for an explanation for doing this.
+
+Please use `ksch-workflows:master` as target branch.
