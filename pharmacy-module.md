@@ -1,0 +1,2 @@
+- Drug storehouse management
+- Register drug disposal
