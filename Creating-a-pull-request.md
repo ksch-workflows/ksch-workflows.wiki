@@ -1,4 +1,4 @@
-This page describes how to create a pull request using a command-line interface. With a graphical Git client the steps are the same, just using the respective buttons there.
+This page describes how to create a pull request using a command-line interface for Git. With a graphical Git client the steps are the same, just using the respective buttons there.
 
 # Prerequisites
 - [Git](https://git-scm.com/) is installed on your computer.
