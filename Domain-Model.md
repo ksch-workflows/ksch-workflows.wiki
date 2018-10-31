@@ -17,7 +17,7 @@
 - [Medical records](https://github.com/ksch-workflows/ksch-workflows/wiki/medical-records-module)
 - [Ward management](https://github.com/ksch-workflows/ksch-workflows/wiki/ward-management-module)
 - [Order entry](https://github.com/ksch-workflows/ksch-workflows/wiki/order-entry-module)
-https://github.com/ksch-workflows/ksch-workflows/wiki/laboratory-module)
+- [Laboratory](https://github.com/ksch-workflows/ksch-workflows/wiki/laboratory-module)
 
 ## Administrative services
 - [Billing](https://github.com/ksch-workflows/ksch-workflows/wiki/billing-module)
