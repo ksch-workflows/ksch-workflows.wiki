@@ -4,5 +4,5 @@
 
 **Developer Guide**
 - [Architecture](architecture)
-- [Creating a pull request](create-pull-request)
+- [Creating a pull request](Creating-a-pull-request)
 - [Introducting a new module](new-module)
