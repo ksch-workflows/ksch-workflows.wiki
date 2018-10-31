@@ -1,0 +1,3 @@
+- medical history
+- examinations
+- treatments
