@@ -12,7 +12,7 @@ Further the following assumptions are taken in the instructions below:
 # Create a new branch
 ```
 git checkout master
-git pull upstream/master
+git pull upstream master
 git checkout -b my-branch-name
 ```
 
