@@ -1,0 +1,4 @@
+- https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
+- https://www.mozilla.org/en-US/MPL/2.0/FAQ/
+- https://www.zdnet.com/article/mozilla-license-becoming-apache-compatible/
+- https://github.com/openmrs/openmrs-core/blob/master/LICENSE
