@@ -1,2 +1,20 @@
-- https://dev.to/janux_de/building-a-greenfield-hospital-information-system-with-java-spring-boot-apache-wicket-and-gradle-4np1
+
+# Overview
+
+See https://dev.to/janux_de/building-a-greenfield-hospital-information-system-with-java-spring-boot-apache-wicket-and-gradle-4np1
+
+# Architectural goals
+## Simplicity
+- Accept cognitive limitations by humans in general.
+- Simple = not interleaved
+
+## Correctness
+- As the system deals with the health care of people, the "good enough" standard means that either something works as intended or doesn't work at all.
+- Especially those components which deal with the medical records and prescriptions.
+
+## Evolveablity
+It has to be possible to change the behavior of the system according to changing business rules and requirements.
+
+# References
+
 - https://speakerdeck.com/axelfontaine/majestic-modular-monoliths
