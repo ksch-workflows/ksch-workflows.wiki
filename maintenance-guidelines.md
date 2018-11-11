@@ -11,7 +11,7 @@ See https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/c
 
 # Code style
 - The official code style is defined via [checkstyle.xml](#).
-- They are one the "warning" level 
+- They are logged on the "warning" level to avoid distracting new contributors. However, violations will be fixed at some point in "Housekeeping" commits.
 
 # References
 - https://bestpractices.coreinfrastructure.org/en
