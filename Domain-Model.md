@@ -11,6 +11,9 @@
 # Modularization concept
 
 ## ~~User interface~~ Workflows
+
+The source code in this modules specifies the policies at the hospital. All source code located here should be readable by domain experts.
+
 - Administration
 - Registration
 - Doctor's office
