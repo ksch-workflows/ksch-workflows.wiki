@@ -15,3 +15,4 @@ See https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/c
 
 # References
 - https://bestpractices.coreinfrastructure.org/en
+- https://opensource.guide/leadership-and-governance/
