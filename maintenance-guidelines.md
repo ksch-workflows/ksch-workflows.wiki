@@ -1,7 +1,7 @@
 
 # Core Infrastructure Best Practices
 
-At some day, the project should get CII Best Practice badge.
+At some day, the project should get the CII Best Practice badge.
 
 See https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md
 
