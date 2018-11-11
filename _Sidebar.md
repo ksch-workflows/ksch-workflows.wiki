@@ -1,6 +1,7 @@
 **Project Management**
 - [Domain model](domain-model)
 - [Requirements](requirements)
+- [Maintenance guidelines](maintenance-guidelines)
 
 **Developer Guide**
 - [Architecture](architecture)
