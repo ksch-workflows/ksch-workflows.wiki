@@ -7,3 +7,6 @@
 - https://camunda.com/products/bpmn-engine/
 - https://github.com/camunda/camunda-bpm-platform
 
+# Architectural integrety
+- try https://www.archunit.org/
+- Specify rules for the software design
