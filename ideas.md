@@ -1,0 +1,7 @@
+# Workflow engine
+- Camunda also under Apache 2.0 license
+- Maybe "steel" their workflow engine, and adopt it as a K.S.C.H. Workflows module
+- Maybe it can be possible to develop a "shared mental model" between the hospital staff, consultants, and developers.
+- https://camunda.com/products/bpmn-engine/
+- https://github.com/camunda/camunda-bpm-platform
+
