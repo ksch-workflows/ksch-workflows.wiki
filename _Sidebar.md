@@ -2,6 +2,7 @@
 - [Domain model](domain-model)
 - [Requirements](requirements)
 - [Maintenance](maintenance-guidelines)
+- [Ideas](ideas)
 
 **Developer Guide**
 - [Architecture](architecture)
