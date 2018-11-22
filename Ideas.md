@@ -10,3 +10,7 @@
 # Architectural integrety
 - try https://www.archunit.org/
 - Specify rules for the software design
+
+# Bachelor / Master thesis as GitHub tickets
+
+See example: https://github.com/citlab/Intercloud/issues/4
