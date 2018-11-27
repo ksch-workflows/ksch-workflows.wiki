@@ -16,7 +16,7 @@ The source code in this modules specifies the policies at the hospital. All sour
 
 - Administration
 - Registration
-- Doctor's office
+- [Doctor's office](doctors-office)
 - Pharmacy
 
 ## Clinical services
