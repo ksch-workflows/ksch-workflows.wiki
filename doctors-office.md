@@ -1,0 +1,2 @@
+- https://en.wikipedia.org/wiki/Medical_history
+- https://www.amboss.com/de/wissen/Anamnese
