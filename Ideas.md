@@ -14,3 +14,7 @@
 # Bachelor / Master thesis as GitHub tickets
 
 See example: https://github.com/citlab/Intercloud/issues/4
+
+# Collaboration with OpenMRS project
+
+The Apache 2.0 license is very liberal. For an explanation in plain English, click here. As it is compatible with the Mozilla Public License 2.0, a future collaboration with the OpenMRS project is not excluded.
