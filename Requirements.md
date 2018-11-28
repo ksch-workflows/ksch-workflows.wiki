@@ -4,15 +4,18 @@
 # Legal
 
 
-## Questions
+# Features
+- Sync with academy
+- Merge patient accounts
+- Replace expense spreadsheets
 
-### What legal requirements are relevant for us?
+## What legal requirements are relevant for us?
 
 - regulations
 - accreditation
 - compliance
 
-### How should the layout of patient numbers look like?
+## How should the layout of patient numbers look like?
 - (a) Year and six digit random number: 18-324-783
 - (b) Six digit random trailing [checksum digit](https://en.wikipedia.org/wiki/Luhn_algorithm): 982-394-5 (https://en.wikipedia.org/wiki/Luhn_algorithm)
 - (c) Year and four digit incremental number: 18-1000
