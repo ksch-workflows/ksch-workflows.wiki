@@ -27,14 +27,10 @@ The Apache 2.0 license is very liberal. For an explanation in plain English, cli
 - [TaoTronics USB Laser-Barcodescanner Deutsche Tastatur: Amazon.de: Elektronik](https://www.amazon.de/gp/product/B00FEALRWG/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 - [Brother P-touch QL570 Etikettendrucker (USB 2.0) schwarz/silber: Amazon.de: Bürobedarf & Schreibwaren](https://www.amazon.de/Brother-P-touch-Etikettendrucker-schwarz-silber/dp/B001FQL2HI/ref=sr_1_3?ie=UTF8&qid=1523730128&sr=8-3&keywords=Brother+QL570)
 - [Brother Original QL700 Etikettendrucker: Amazon.de: Drogerie & Körperpflege](https://www.amazon.de/Brother-QL700-Original-Etikettendrucker/dp/B0083WHWGM/ref=dp_ob_title_ce)
-- []()
-- []()
 
 # Fingerprint scanner
 
 Using fingerprint scanners proofed useful in the Civil Service when trying to cope with the refugee-crisis. It allows quick and reliable identification of people how might not have proper documents.
 
-
-
-
-
+- [Microsoft Fingerprint Reader in Linux with libfprint](https://www.youtube.com/watch?v=QdRLVU-Ce_U) (8 sec, proof of concept)
+- [Secugen Hamster Pro 20 (HU20)](https://www.amazon.de/Secugen-Hamster-Pro-20-HU20/dp/B00KMRM43M/ref=pd_sbs_147_10?_encoding=UTF8&pd_rd_i=B00KMRM43M&pd_rd_r=de2899bd-b84f-11e8-9b4f-a73242c6a7d3&pd_rd_w=IQ7US&pd_rd_wg=ASL8Y&pf_rd_i=desktop-dp-sims&pf_rd_m=A3JWKAKR8XB7XF&pf_rd_p=946762da-975a-438a-9e2b-a585cbe769b5&pf_rd_r=KR2CH4PF8KZZ0ZPZNA0F&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=KR2CH4PF8KZZ0ZPZNA0F)
