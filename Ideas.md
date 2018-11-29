@@ -1,6 +1,6 @@
 - [Workflow engine](https://github.com/ksch-workflows/ksch-workflows/wiki/workflow-engine)
 - [Barcode scanner](https://github.com/ksch-workflows/ksch-workflows/wiki/barcode-scanner)
-- [Fingerprint scanner](https://github.com/ksch-workflows/ksch-workflows/wiki/fingerprint-scanner)
+- [Patient Identification with Fingerprints](https://github.com/ksch-workflows/ksch-workflows/wiki/Patient-Identification-with-Fingerprints)
 
 # Miscellaneous
 ## Architectural integrety
