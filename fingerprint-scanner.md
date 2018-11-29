@@ -9,4 +9,4 @@ Using fingerprint scanners proofed useful in the Civil Service when trying to co
 - [Secugen Hamster Pro 20 (HU20)](https://www.amazon.de/Secugen-Hamster-Pro-20-HU20/dp/B00KMRM43M/ref=pd_sbs_147_10?_encoding=UTF8&pd_rd_i=B00KMRM43M&pd_rd_r=de2899bd-b84f-11e8-9b4f-a73242c6a7d3&pd_rd_w=IQ7US&pd_rd_wg=ASL8Y&pf_rd_i=desktop-dp-sims&pf_rd_m=A3JWKAKR8XB7XF&pf_rd_p=946762da-975a-438a-9e2b-a585cbe769b5&pf_rd_r=KR2CH4PF8KZZ0ZPZNA0F&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=KR2CH4PF8KZZ0ZPZNA0F)
 - [SourceAFIS](https://en.wikibooks.org/wiki/SourceAFIS)
 - [Automated fingerprint identification](https://en.wikipedia.org/wiki/Automated_fingerprint_identification)
-
+- [Fingerprint scanner commandline tool for Linux based on libfprint ](https://github.com/ulif/fpscan)
