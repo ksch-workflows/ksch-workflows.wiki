@@ -1,3 +1,4 @@
+- http://trishagee.github.io/presentation/code_review_best_practice/
 - https://www.linuxjournal.com/content/code-review-excerpt-vm-brasseurs-new-book-forge-your-future-open-source
 - https://twitter.com/upsource_jb/status/1052235145816760320
 - https://blog.philipphauer.de/code-review-guidelines/
