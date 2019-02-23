@@ -1,0 +1,6 @@
+- https://taskarmy.com/
+- https://www.ryrob.com/freelance-jobs/
+- https://www.freelancer.com/jobs/
+- https://www.upwork.com/
+- https://www.forbes.com/sites/abdullahimuhammed/2017/06/16/79-websites-to-get-freelance-jobs-fast/#542da6f51688
+- https://hackernoon.com/working-with-freelancers-in-a-tech-startup-9833f0ab8d7c
