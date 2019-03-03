@@ -17,6 +17,8 @@
 - https://www.youtube.com/watch?v=C6XHpRTKnzU
 - https://www.youtube.com/watch?v=9GRVEdWuxmA
 - https://www.amazon.de/KKmoon-Quittungsbeleg-Kassenschublade-Restaurant-Einzelhandel/dp/B01NBW0SC8/ref=sr_1_4?ie=UTF8&qid=1551596035&sr=8-4&keywords=receipt+printer
+- https://stackoverflow.com/questions/6845582/printing-a-web-page-to-pos-printer
+- https://stackoverflow.com/questions/5232531/receipt-printer-print-from-webpage
 
 # Bypass Preview dialog
 
