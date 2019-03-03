@@ -15,6 +15,12 @@
 
 # Receipt printer
 - https://www.youtube.com/watch?v=C6XHpRTKnzU
+- https://www.youtube.com/watch?v=9GRVEdWuxmA
+
+# Bypass Preview dialog
+
+- https://www.odoo.com/de_DE/forum/hilfe-1/question/seamlessly-print-pos-receipt-without-using-posbox-109169
+- https://www.websitesupport.info/hc/en-us/articles/205075144-Bypass-the-Print-Dialog-Box-in-Firefox
 
 
 # References
