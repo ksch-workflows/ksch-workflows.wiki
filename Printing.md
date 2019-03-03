@@ -11,6 +11,7 @@
 
 # CSS
 - https://alistapart.com/article/goingtoprint
+- https://css-tricks.com/quick-tip-making-a-print-this-page-button/
 
 # Receipt printer
 - https://www.youtube.com/watch?v=C6XHpRTKnzU
