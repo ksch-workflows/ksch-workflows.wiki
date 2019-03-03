@@ -1,0 +1,20 @@
+- HTML is getting printed by the browser
+- Maybe one SVG per page
+
+
+# Java PDF libs
+- https://pdfbox.apache.org/
+
+# JavaScript
+- https://stackoverflow.com/questions/16894683/how-to-print-html-content-on-click-of-a-button-but-not-the-page
+- http://printjs.crabbly.com/
+
+# CSS
+- https://alistapart.com/article/goingtoprint
+
+# Receipt printer
+- https://www.youtube.com/watch?v=C6XHpRTKnzU
+
+
+# References
+- https://kbdeveloper.qoppa.com/how-to-print-a-pdf-document-from-a-web-application/
