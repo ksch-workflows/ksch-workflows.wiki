@@ -1,5 +1,6 @@
 
 - [ ] [Circular dependencies]() are avoided, if in any way possible. (see [lattix.com](https://lattix.com/blog/2017/07/26/why-cyclic-dependencies-are-bad))
+- [ ] "Clever tricks" are avoided like the plague. (see [cs.utexas.edu](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html))
 
 
 
