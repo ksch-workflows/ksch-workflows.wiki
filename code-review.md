@@ -1,3 +1,10 @@
+
+- [ ] [Circular dependencies]() are avoided, if in any way possible. (see [lattix.com](https://lattix.com/blog/2017/07/26/why-cyclic-dependencies-are-bad))
+
+
+
+# References
+
 - http://trishagee.github.io/presentation/code_review_best_practice/
 - https://www.linuxjournal.com/content/code-review-excerpt-vm-brasseurs-new-book-forge-your-future-open-source
 - https://twitter.com/upsource_jb/status/1052235145816760320
