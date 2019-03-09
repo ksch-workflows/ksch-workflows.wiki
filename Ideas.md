@@ -2,8 +2,14 @@
 - [Barcode scanner](https://github.com/ksch-workflows/ksch-workflows/wiki/barcode-scanner)
 - [Patient Identification with Fingerprints](https://github.com/ksch-workflows/ksch-workflows/wiki/Patient-Identification-with-Fingerprints)
 
+# Features
+## Run browser in kiosk mode
+
+- https://porteus-kiosk.org/index.html#about
+- https://willhaley.com/blog/debian-fullscreen-gui-kiosk/
+
 # Miscellaneous
-## Architectural integrety
+## Architectural integrity
 - try https://www.archunit.org/
 - Specify rules for the software design
 
