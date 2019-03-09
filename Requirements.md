@@ -2,18 +2,12 @@
 - [Issue drafts](Issue-drafts)
 
 # Legal
-
+https://dev.to/italon9/comment/98o8
 
 # Features
 - Sync with academy
 - Merge patient accounts
 - Replace expense spreadsheets
-
-## What legal requirements are relevant for us?
-
-- regulations
-- accreditation
-- compliance
 
 ## How should the layout of patient numbers look like?
 - (a) Year and six digit random number: 18-324-783
