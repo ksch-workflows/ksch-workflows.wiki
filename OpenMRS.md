@@ -1,0 +1,1 @@
+https://talk.openmrs.org/t/an-amazing-future-for-openmrs/22328
