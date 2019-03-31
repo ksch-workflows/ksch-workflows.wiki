@@ -1,0 +1,2 @@
+- https://twitter.com/Janux_DE/status/1089111666128764928
+- https://www.satvix.com/
