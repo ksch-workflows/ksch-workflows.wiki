@@ -1,1 +1,2 @@
 - https://dev.to/theninehertz/learn-about-healthcare-app-development-m24
+- https://www.gmc-uk.org/ethical-guidance/ethical-guidance-for-doctors/good-medical-practice
