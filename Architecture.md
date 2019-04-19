@@ -7,7 +7,7 @@
 # Modular monoliths
 
 - [Majestic Modular Monoliths -- Axel Fontaine](https://speakerdeck.com/axelfontaine/majestic-modular-monoliths)
-- [Building better monoliths – Implementing modulithic applications with Spring by Oliver Gierke](https://www.youtube.com/watch?v=0Sw4EthrT9E)
+- [Implementing modulithic applications with Spring -- Oliver Gierke](https://www.youtube.com/watch?v=0Sw4EthrT9E)
 - [GOTO 2018 • Modular Monoliths • Simon Brown](https://www.youtube.com/watch?v=5OjqD-ow8GE)
 
 # Shared modules
