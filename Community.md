@@ -1,0 +1,3 @@
+- https://hacktoberfest.digitalocean.com/
+- https://github.com/agoldis/learn-by-contributing
+- https://dev.to/ben/whos-looking-for-open-source-contributors-august-13-edition-1epm
