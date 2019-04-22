@@ -10,6 +10,12 @@
 - [Implementing modulithic applications with Spring -- Oliver Gierke](https://www.youtube.com/watch?v=0Sw4EthrT9E)
 - [GOTO 2018 • Modular Monoliths • Simon Brown](https://www.youtube.com/watch?v=5OjqD-ow8GE)
 
+# Principles
+
+## Simplicity
+
+- [Rewritable software -- lukego](https://github.com/lukego/blog/issues/12)
+
 # Other applications
 - http://www.efaps.org/
 
