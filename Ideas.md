@@ -9,6 +9,11 @@
 - https://willhaley.com/blog/debian-fullscreen-gui-kiosk/
 
 # Miscellaneous
+
+## Metrics
+
+https://www.thoughtworks.com/radar/techniques/four-key-metrics
+
 ## Architectural integrity
 - try https://www.archunit.org/
 - Specify rules for the software design
