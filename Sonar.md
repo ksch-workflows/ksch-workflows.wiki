@@ -1,0 +1,2 @@
+- https://github.com/marcelbirkner/docker-sonarqube-qualityprofiles
+- https://docs.docker.com/samples/library/sonarqube/
