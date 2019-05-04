@@ -4,6 +4,3 @@ See https://getbootstrap.com
 
 # Documentation
 https://getbootstrap.com/docs/4.1/getting-started/introduction/
-
-# Advantages
-- Makes the creation of complex layouts fairly easy.
