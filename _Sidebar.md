@@ -7,8 +7,9 @@
 
 
 **Developer Guide**
+- [Code review](code-review)
 - [Architecture](architecture)
 - [UX](user-experience)
 - [Creating a pull request](Creating-a-pull-request)
 - [Introducing a new module](new-module)
-- [Code review](code-review)
+
