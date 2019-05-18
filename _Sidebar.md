@@ -2,11 +2,13 @@
 - [Domain model](domain-model)
 - [Requirements](requirements)
 - [Maintenance](maintenance-guidelines)
+- [Community](community)
 - [Ideas](ideas)
+
 
 **Developer Guide**
 - [Architecture](architecture)
 - [UX](user-experience)
 - [Creating a pull request](Creating-a-pull-request)
-- [Introducting a new module](new-module)
+- [Introducing a new module](new-module)
 - [Code review](code-review)
