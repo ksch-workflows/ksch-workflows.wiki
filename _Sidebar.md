@@ -1,6 +1,5 @@
 **Project Management**
 - [Domain model](domain-model)
-- [Requirements](requirements)
 - [Maintenance](maintenance-guidelines)
 - [Community](community)
 
