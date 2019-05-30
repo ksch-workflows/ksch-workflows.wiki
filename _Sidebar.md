@@ -3,8 +3,6 @@
 - [Requirements](requirements)
 - [Maintenance](maintenance-guidelines)
 - [Community](community)
-- [Ideas](ideas)
-
 
 **Developer Guide**
 - [Code review](code-review)
