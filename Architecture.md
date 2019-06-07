@@ -16,3 +16,8 @@
 
 - [Rewritable software -- lukego](https://github.com/lukego/blog/issues/12)
 
+## Command-query separation
+
+- https://martinfowler.com/bliki/CommandQuerySeparation.html
+
+
