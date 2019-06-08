@@ -33,10 +33,12 @@ The source code in this modules specifies the policies at the hospital. All sour
 - [Staff](https://github.com/ksch-workflows/ksch-workflows/wiki/staff-module)
 - [Reports](https://github.com/ksch-workflows/ksch-workflows/wiki/reports-module)
 
-- https://en.wikipedia.org/wiki/Unix_philosophy#Eric_Raymond%E2%80%99s_17_Unix_Rules
-- http://olivergierke.de/2013/01/whoops-where-did-my-architecture-go/
+
 
 # Research
+
+- https://en.wikipedia.org/wiki/Unix_philosophy#Eric_Raymond%E2%80%99s_17_Unix_Rules
+- http://olivergierke.de/2013/01/whoops-where-did-my-architecture-go/
 
 ## Modular monoliths
 
