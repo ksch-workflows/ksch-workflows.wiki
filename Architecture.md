@@ -33,7 +33,9 @@ The source code in this modules specifies the policies at the hospital. All sour
   - examinations
   - treatments
 - [Ward management](https://github.com/ksch-workflows/ksch-workflows/wiki/ward-management-module)
-- [Order entry](https://github.com/ksch-workflows/ksch-workflows/wiki/order-entry-module)
+- Order entry
+  - Computerized physician order entry (CPOE)
+  - Request things required for patient care, e.g. procedures, imaging, tests
 - [Laboratory](https://github.com/ksch-workflows/ksch-workflows/wiki/laboratory-module)
 
 ## Administrative services
