@@ -9,6 +9,11 @@
 - Also see: https://bahmni.atlassian.net/wiki/spaces/BAH/pages/115805323/High+Level+User+Workflows+in+Bahmni
 
 # Miscellaneous
+
+- https://www.verywellhealth.com/importants-parts-of-a-medical-record-2317249
+- https://en.wikipedia.org/wiki/Medical_record
+- https://en.wikipedia.org/wiki/Electronic_health_record
+
 ## Patient journey
 - [Process mapping the patient journey: an introduction](https://www.bmj.com/content/341/bmj.c4078)
 
