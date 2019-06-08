@@ -21,14 +21,17 @@ The source code in this modules specifies the policies at the hospital. All sour
 - Pharmacy
 
 ## Clinical services
-- [Patient management](https://github.com/ksch-workflows/ksch-workflows/wiki/patient-management-module)
+- Patient management
   - Master Patient Index (MPI)
   - Admission
   - Discharge
   - (Transfer)
   - Patient profile
 - [Pharmacy](https://github.com/ksch-workflows/ksch-workflows/wiki/pharmacy-module)
-- [Medical records](https://github.com/ksch-workflows/ksch-workflows/wiki/medical-records-module)
+- Medical records
+  - medical history
+  - examinations
+  - treatments
 - [Ward management](https://github.com/ksch-workflows/ksch-workflows/wiki/ward-management-module)
 - [Order entry](https://github.com/ksch-workflows/ksch-workflows/wiki/order-entry-module)
 - [Laboratory](https://github.com/ksch-workflows/ksch-workflows/wiki/laboratory-module)
