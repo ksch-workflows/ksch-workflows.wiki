@@ -15,4 +15,4 @@
 ## Hospital news
 
 - [Zahl der Behandlungsfehler steigt leicht](https://www.tagesschau.de/inland/gutachter-behandlungsfehler-101.html)
-
+- [Kosten steigen deutlich](https://www.tagesschau.de/inland/krankenhaus-kosten-101.html)
