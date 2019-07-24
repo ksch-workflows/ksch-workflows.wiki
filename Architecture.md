@@ -56,6 +56,9 @@ The source code in this modules specifies the policies at the hospital. All sour
 - [Implementing modulithic applications with Spring -- Oliver Gierke](https://www.youtube.com/watch?v=0Sw4EthrT9E)
 - [GOTO 2018 • Modular Monoliths • Simon Brown](https://www.youtube.com/watch?v=5OjqD-ow8GE)
 
+## Interesting other projects
+- OpenMRS
+- https://www.pulsetile.com/
 
 
 
