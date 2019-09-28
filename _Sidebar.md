@@ -4,6 +4,7 @@
 - [Community](community)
 
 **Developer Guide**
+- [Collaboration](collaboration)
 - [Code review](code-review)
 - [Architecture](architecture)
 - [UX](user-experience)
