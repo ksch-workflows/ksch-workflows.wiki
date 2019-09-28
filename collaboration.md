@@ -1,0 +1,2 @@
+- http://smallcultfollowing.com/babysteps/blog/2018/06/20/proposal-for-a-staged-rfc-process/
+- https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/
