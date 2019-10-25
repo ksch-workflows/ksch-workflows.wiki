@@ -1,3 +1,6 @@
+**Domain**
+- [Research](research)
+
 **Project Management**
 - [Domain model](domain-model)
 - [Maintenance](maintenance-guidelines)
