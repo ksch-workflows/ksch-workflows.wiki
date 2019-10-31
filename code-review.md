@@ -5,6 +5,12 @@
 
 
 
+# General guidelines
+
+- Refactoring should be done in separate pull requests
+- The diff should be maximum 350 added lines
+
+
 # References
 
 - http://trishagee.github.io/presentation/code_review_best_practice/
