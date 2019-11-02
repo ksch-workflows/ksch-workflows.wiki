@@ -7,6 +7,7 @@
 
 # General guidelines
 
+- "TDD is a must."
 - Refactoring should be done in separate pull requests
 - The diff should be maximum 350 added lines
 
