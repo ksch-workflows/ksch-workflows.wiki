@@ -12,5 +12,6 @@
 - [Architecture](architecture)
 - [UX](user-experience)
 - [Creating a pull request](Creating-a-pull-request)
+- [Code style](CodeStyle)
 
 
